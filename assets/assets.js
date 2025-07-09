@@ -101,13 +101,13 @@ export const workData = [
     title: "Urban Eye",
     description: "Camera Geolocation Application",
     bgImage: "/work-4.png",
-    link: "https://github.com/rajaashishdev/urbaneyes.git",
+    link: "https://github.com/rajaashishdev/urbaneyes",
   },
   {
     title: "Learnod",
     description: "Interactive learning platform",
     bgImage: "/work-1.png",
-    link: "https://github.com/aashishrajdev/learnod",
+    link: "https://github.com/aashishrajdev/learnodv2",
   },
   {
     title: "Playlisty",
